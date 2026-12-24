@@ -2,7 +2,7 @@
 """Comprueba Apache Axis 1.x: version, servicios, CVE-2018-8032 (XSS) y acceso a AdminService.
 
 No despliega ni modifica nada. Usar solo con autorizacion.
-  python3 axis_check.py http://ctf.com/01disd/services/AdminService
+  python3 axis_check.py http://IP/01disd/services/AdminService
   python3 axis_check.py URL --proxy http://127.0.0.1:8080
 """
 import argparse, html, re, ssl, sys, time
